@@ -6,6 +6,8 @@ z. B. Wald, Fluss, Autobahn, Wohngebiet oder Ackerland.
 Kaggle-Hackathon im Modul *Maschinelles Lernen*, Philipps-Universität Marburg (2026, Teamprojekt).
 **Ergebnis: 99,1 % Accuracy** auf dem privaten Leaderboard, **6. Platz von 27 Teams** (Benchmark des Kurses: 78,5 %).
 
+![Beispielbilder der 10 Klassen](images/samples.png)
+
 ![Leaderboard](leaderboard.png)
 
 ## Ansatz
@@ -25,6 +27,8 @@ Das Notebook enthält den Trainingsverlauf, einen Klassifikationsbericht und ein
 - Häufigste Verwechslungen: AnnualCrop ↔ PermanentCrop, HerbaceousVegetation ↔ Pasture/PermanentCrop
   und River → Highway. Diese Klassen sehen sich auf 64×64-Bildern sehr ähnlich
   (Felder und Wiesen bzw. lange, schmale Strukturen).
+
+<img src="images/confusion_matrix.png" width="520" alt="Confusion Matrix">
 
 ## Mein Beitrag
 
