@@ -1,0 +1,9 @@
+# Wettbewerbsdaten nicht hochladen
+data/
+*.csv
+*.jpg
+
+# Modelle und Sonstiges
+*.pt
+.ipynb_checkpoints/
+__pycache__/
